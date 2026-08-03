@@ -593,7 +593,7 @@ footer .fp{color:#b9b9bf;max-width:320px;font-weight:500}
 <script>
 function toggleMenu(){document.getElementById('menu').classList.toggle('open')}
 function closeMenu(){document.getElementById('menu').classList.remove('open')}
-function demoSubmit(e){e.preventDefault();alert("Thanks! This is a demo form — on your live site this sends straight to your inbox. Call or text 361-317-5019 anytime.");return false}
+function demoSubmit(e){e.preventDefault();alert("Thanks for checking out this demo! The form isn't live yet — on your real site it sends straight to your inbox. Questions about the site? Call or text Zonkel Media at 361-658-2912 anytime.");return false}
 document.getElementById('yr').textContent=new Date().getFullYear();
 const io=new IntersectionObserver((es)=>{es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
