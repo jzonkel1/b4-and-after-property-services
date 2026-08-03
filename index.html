@@ -33,6 +33,7 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
 .eyebrow{font-family:'Archivo',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.22em;font-size:.76rem;color:var(--red);display:inline-block}
 .eyebrow.dash::before,.eyebrow.dash::after{content:"";display:inline-block;width:26px;height:2px;background:var(--red);vertical-align:middle;margin:0 12px 4px}
+@media(min-width:681px){.hero .eyebrow.dash::after{content:none}.hero .eyebrow.dash::before{margin:0 12px 0 0}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:'Archivo',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.98rem;padding:16px 28px;border-radius:3px;transition:.2s;cursor:pointer;border:2px solid transparent}
 .btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(200,24,31,.7)}
 .btn-red:hover{background:var(--red-dark);transform:translateY(-2px)}
